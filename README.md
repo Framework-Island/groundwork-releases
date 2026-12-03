@@ -1,10 +1,10 @@
-# ForgeRoom
+# Groundwork
 
-ForgeRoom is a desktop app for the Mac. It keeps your projects, decisions and tasks on your own computer and works with the AI tools you already use.
+Groundwork is a desktop app for the Mac. It keeps your projects, decisions and tasks on your own computer and works with the AI tools you already use.
 
 ## Download
 
-### [Download ForgeRoom 0.3.98 for Mac](https://github.com/r00tbear/ForgeRoom-releases/releases/download/v0.3.98/ForgeRoom-0.3.98-Apple-Silicon-arm64.dmg)
+### [Download Groundwork 0.3.100 for Mac](https://github.com/Framework-Island/groundwork-releases/releases/download/v0.3.100/Groundwork-0.3.100-Apple-Silicon-arm64.dmg)
 
 For Macs with Apple Silicon (M-series chips). This is the newest version; the link is updated with every release.
 
@@ -17,14 +17,14 @@ Windows: coming later.
 ## Install
 
 1. Open the downloaded `.dmg` file.
-2. Drag **ForgeRoom** into **Applications**.
-3. Open ForgeRoom from Applications.
+2. Drag **Groundwork** into **Applications**.
+3. Open Groundwork from Applications.
 
 The app is signed and notarized by Apple, so macOS opens it without a security warning.
 
 ## Updates
 
-ForgeRoom updates itself. When a new version is out, the app offers **Update**. You don't need to come back to this page.
+Groundwork updates itself. When a new version is out, the app offers **Update**. You don't need to come back to this page.
 
 ## The other files on the release page
 
