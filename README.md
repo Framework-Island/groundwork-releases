@@ -4,7 +4,7 @@ Groundwork is a desktop app for the Mac. It keeps your projects, decisions and t
 
 ## Download
 
-### [Download Groundwork 0.3.107 for Mac](https://github.com/Framework-Island/groundwork-releases/releases/download/v0.3.107/Groundwork-0.3.107-Apple-Silicon-arm64.dmg)
+### [Download Groundwork 0.3.108 for Mac](https://github.com/Framework-Island/groundwork-releases/releases/download/v0.3.108/Groundwork-0.3.108-Apple-Silicon-arm64.dmg)
 
 For Macs with Apple Silicon (M-series chips). This is the newest version; the link is updated with every release.
 
