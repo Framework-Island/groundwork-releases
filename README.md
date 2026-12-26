@@ -7,7 +7,7 @@
 Your projects, decisions and tasks on your own computer,<br>
 working with the AI tools you already use.
 
-**Version 0.3.119** · [What's new](https://github.com/Framework-Island/groundwork-releases/releases/latest)
+**Version 0.3.120** · [What's new](https://github.com/Framework-Island/groundwork-releases/releases/latest)
 
 <br>
 
